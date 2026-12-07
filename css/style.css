@@ -1,6 +1,5 @@
 * {
     box-sizing: border-box;
-
 }
 
 body {
@@ -63,10 +62,7 @@ body {
 }
  /* 여기까지 헤더 */
 
-.main {
 
-    
-}
 .hero {
     min-height: 100vh;
     padding: 0 10%;
@@ -328,7 +324,7 @@ body {
     color:rgb(236, 238, 241);
 }
 
-.contact-card p, a {
+.contact-card p, .contact-card a {
     margin: 0;
     font-size: 15px;
     color: rgb(206, 214, 221);
